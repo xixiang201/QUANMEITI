@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据新闻：婚姻自由再放宽</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="news-body">
+    <nav class="news-nav">
+        <div class="news-nav__inner">
+            <h1 class="news-nav__title">数据新闻</h1>
+            <a href="index.html" class="news-nav__link">返回首页</a>
+        </div>
+    </nav>
+
+    <main class="news-main">
+        <section class="news-section" id="policy-overview">
+            <div class="section-heading">
+                <h2 class="section-title">政策背景与十年婚姻数据</h2>
+                <p class="section-lead">
+                    2025年5月10日，新修订的《婚姻登记条例》正式实施，取消了户口本作为结婚登记的必需材料。
+                    这一政策变化将对我国的婚姻状况产生深远影响。<br>
+                    让我们先回顾过去十年的婚姻数据变化。
+                </p>
+            </div>
+
+            <div class="insight-grid">
+                <article class="data-card">
+                    <div class="highlight-number" id="marriageDecline">50.1%</div>
+                    <p>结婚登记下降幅度（2015-2024）</p>
+                </article>
+                <article class="data-card">
+                    <div class="highlight-number" id="divorceDecline">31.8%</div>
+                    <p>离婚登记下降幅度（2015-2024）</p>
+                </article>
+                <article class="data-card">
+                    <div class="highlight-number" id="totalMarriage">610.6万</div>
+                    <p>2024年结婚登记对数</p>
+                </article>
+            </div>
+
+            <div class="chart-panel">
+                <h3 class="panel-title">中国近十年婚姻数据变化趋势</h3>
+                <div id="marriageChart" class="chart"></div>
+            </div>
+
+            <div class="data-explainer">
+                <article class="explainer-block">
+                    <h4>结婚登记趋势</h4>
+                    <p>
+                        从2015年的1224.71万对到2024年的610.6万对，结婚登记数量呈现持续下降趋势，
+                        十年间减少了50.1%。这一趋势反映了当代年轻人婚恋观念的变化，
+                        以及经济压力、教育水平提升等多方面因素的影响。
+                    </p>
+                </article>
+                <article class="explainer-block">
+                    <h4>离婚登记变化</h4>
+                    <p>
+                        离婚登记数量在2019年达到峰值470.06万对后，呈现波动下降趋势。
+                        2021年出现显著下降，可能与离婚冷静期政策的实施有关。
+                        整体十年间下降31.8%，显示婚姻稳定性有所提升。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="news-section news-section--gradient" id="video-explain">
+            <div class="section-heading">
+                <h2 class="section-title">数据可视化解读</h2>
+                <p class="section-lead">
+                    通过动态可视化视频，深入了解婚姻数据背后的社会变迁和政策影响。
+                </p>
+            </div>
+
+            <div class="video-card">
+                <div class="video-placeholder">
+                    <video class="video-player" src="数据新闻.mp4" controls playsinline preload="metadata">
+                        您的浏览器不支持视频播放，请下载后观看。
+                    </video>
+                </div>
+                <div class="video-points">
+                    <h3>视频内容要点</h3>
+                    <ul>
+                        <li>十年婚姻数据动态变化展示</li>
+                        <li>政策变化对婚姻登记的潜在影响分析</li>
+                        <li>历史回响：婚姻登记制度的演进</li>
+                        <li>政策温度的显露</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section" id="policy-impact">
+            <div class="section-heading">
+                <h2 class="section-title">政策影响分析</h2>
+            </div>
+
+            <div class="chart-panel">
+                <h3 class="panel-title">2024/2025 季度婚姻登记对比</h3>
+                <div id="quarterComparison" class="chart chart--wide"></div>
+            </div>
+
+            <div class="policy-grid">
+                <article class="policy-step">
+                    <span class="policy-step__badge">1</span>
+                    <div>
+                        <h3>取消户口本要求</h3>
+                        <p>结婚登记不再需要提供户口本，简化了登记流程。</p>
+                    </div>
+                </article>
+                <article class="policy-step">
+                    <span class="policy-step__badge">2</span>
+                    <div>
+                        <h3>身份证即可办理</h3>
+                        <p>仅凭身份证即可完成结婚登记，降低办理门槛。</p>
+                    </div>
+                </article>
+                <article class="policy-step">
+                    <span class="policy-step__badge">3</span>
+                    <div>
+                        <h3>提升登记便利性</h3>
+                        <p>减少证明材料，提高婚姻登记效率。</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="policy-panel">
+                <a class="qr-panel" href="https://xixiang201.github.io/xinwenmeiti/" target="_blank" rel="noopener noreferrer">
+                    <h3>互动体验</h3>
+                    <div class="qr-panel__image">
+                        <img src="网页二维码.png" alt="H5互动二维码">
+                    </div>
+                    <p class="qr-panel__lead">扫码体验H5互动内容</p>
+                    <p class="qr-panel__hint">了解新政策如何影响婚姻登记流程</p>
+                </a>
+
+                <div class="impact-grid">
+                    <div class="impact-card-wrapper impact-card-wrapper--right">
+                        <article class="impact-card">
+                            <div class="impact-icon impact-icon--green">
+                                <svg viewBox="0 0 20 20" aria-hidden="true">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h4>结婚率可能上升</h4>
+                            <p>简化流程可能鼓励更多情侣登记结婚。</p>
+                        </article>
+                    </div>
+                    <div class="impact-card-wrapper impact-card-wrapper--right">
+                        <article class="impact-card">
+                            <div class="impact-icon impact-icon--blue">
+                                <svg viewBox="0 0 20 20" aria-hidden="true">
+                                    <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                                </svg>
+                            </div>
+                            <h4>流动人口受益</h4>
+                            <p>在人口流动加剧的今天，新政策适应了社会发展的实际需求。民政部有关负责人解读，取消户口簿规定主要是从人口流动客观规律出发，推动相关公共服务随人走。</p>
+                        </article>
+                    </div>
+                    <div class="impact-card-wrapper impact-card-wrapper--right">
+                        <article class="impact-card">
+                            <div class="impact-icon impact-icon--purple">
+                                <svg viewBox="0 0 20 20" aria-hidden="true">
+                                    <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                                </svg>
+                            </div>
+                            <h4>数字化进程加速</h4>
+                            <p>推动婚姻登记服务的数字化转型。将婚姻登记的资格核验手段，从依靠个人提供的、易被家庭控制的纸质文件（户口本），转变为依靠国家建立的、跨部门联通的数据系统进行无声的、自动化的在线核验。</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="impact-row">
+                <div class="impact-row__spacer"></div>
+                <div class="impact-highlight impact-highlight--wide">
+                    <div class="impact-highlight__content">
+                        <h4>婚姻自主性显著提升</h4>
+                        <p>过去需户口本意味着需征得家庭同意，而新政策降低了家庭对婚姻的直接干预。这对于因户籍问题被阻挠的群体尤为重要，如异地户籍伴侣或家庭反对的婚姻。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section news-section--gradient" id="summary">
+            <div class="section-heading">
+                <h2 class="section-title">总结与展望</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>核心发现</h3>
+                <div class="summary-grid">
+                    <div>
+                        <h4>数据趋势</h4>
+                        <ul class="insight-list">
+                            <li>结婚登记数量十年间下降50.1%</li>
+                            <li>离婚登记数量呈现波动下降趋势</li>
+                            <li>年轻人婚恋观念发生深刻变化</li>
+                            <li>政策调整与社会变迁密切相关</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>政策意义</h4>
+                        <ul class="insight-list">
+                            <li>简化婚姻登记流程，提升便利性</li>
+                            <li>适应数字化时代发展需求</li>
+                            <li>为流动人口提供更多便利</li>
+                            <li>可能对未来婚姻数据产生积极影响</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="outlook-card">
+                <h3>未来展望</h3>
+                    <p>
+                        数据的背后，不仅是现状的描摹，更是未来的伏笔。取消户口本这一看似简单的程序变革，
+                        如同投下的一颗石子，其激起的涟漪将深远地影响中国社会的婚姻图景。告别户口本，只是一个开始。
+                        我们正在走向一个这样的未来：结婚与否，更多是自由的选择；婚姻本身，则更需要智慧的经营。
+                        这并非削弱了婚姻的神圣性，而是将其归还给真正的主角——那两个相爱、自愿、并准备共担风雨的“合伙人”。
+                    </p>
+                    <p>
+                        从“能不能结”的程序焦虑，到“该不该结”的理性审慎，再到“如何幸福”的终身学习，
+                        这将是中国婚姻观念一场静水深流的伟大进化。
+                    </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="news-footer">
+        <p>© 2025 数据新闻团队 | 基于公开数据的专业分析</p>
+    </footer>
+
+    <script>
+        // 婚姻数据
+        const marriageData = [
+            {年份: 2015, 结婚登记对数: 1224.71, 离婚登记对数: 384.14},
+            {年份: 2016, 结婚登记对数: 1142.82, 离婚登记对数: 415.8},
+            {年份: 2017, 结婚登记对数: 1063.1, 离婚登记对数: 437.4},
+            {年份: 2018, 结婚登记对数: 1013.94, 离婚登记对数: 446.08},
+            {年份: 2019, 结婚登记对数: 927.33, 离婚登记对数: 470.06},
+            {年份: 2020, 结婚登记对数: 814.33, 离婚登记对数: 433.9},
+            {年份: 2021, 结婚登记对数: 764.3, 离婚登记对数: 283.93},
+            {年份: 2022, 结婚登记对数: 683.5, 离婚登记对数: 287.92},
+            {年份: 2023, 结婚登记对数: 768.21, 离婚登记对数: 360.53},
+            {年份: 2024, 结婚登记对数: 610.6, 离婚登记对数: 262.1},
+            {年份: 2025, 结婚登记对数: 515.2, 离婚登记对数: 207.7}
+        ];
+
+        const quarterComparisonData = {
+            quarters: ['第一季度', '第二季度', '第三季度'],
+            marriage2024: [196.9, 146.1, 131.7],
+            divorce2024: [57.3, 70.1, 69.3],
+            marriage2025: [181.0, 172.9, 161.3],
+            divorce2025: [63.0, 70.1, 74.6]
+        };
+
+        // 初始化图表
+        document.addEventListener('DOMContentLoaded', function() {
+            const chartDom = document.getElementById('marriageChart');
+            const charts = [];
+            const myChart = echarts.init(chartDom);
+            charts.push(myChart);
+
+            const option = {
+                title: {
+                    text: '中国近十年婚姻数据变化',
+                    left: 'center',
+                    textStyle: {
+                        fontSize: 18,
+                        fontWeight: 'bold',
+                        color: '#2C3E50'
+                    }
+                },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: {
+                        type: 'cross'
+                    },
+                    formatter: function(params) {
+                        let result = params[0].name + '年<br/>';
+                        params.forEach(param => {
+                            result += param.seriesName + ': ' + param.value + '万对<br/>';
+                        });
+                        return result;
+                    }
+                },
+                legend: {
+                    data: ['结婚登记对数', '离婚登记对数'],
+                    top: 40,
+                    textStyle: {
+                        fontSize: 14
+                    }
+                },
+                grid: {
+                    left: '3%',
+                    right: '4%',
+                    bottom: '3%',
+                    top: '15%',
+                    containLabel: true
+                },
+                xAxis: {
+                    type: 'category',
+                    data: marriageData.map(item => item.年份),
+                    axisLabel: {
+                        fontSize: 12
+                    }
+                },
+                yAxis: {
+                    type: 'value',
+                    name: '万对',
+                    axisLabel: {
+                        fontSize: 12
+                    }
+                },
+                series: [
+                    {
+                        name: '结婚登记对数',
+                        type: 'line',
+                        data: marriageData.map(item => item.结婚登记对数),
+                        smooth: true,
+                        lineStyle: {
+                            color: '#5DADE2',
+                            width: 3
+                        },
+                        itemStyle: {
+                            color: '#5DADE2'
+                        },
+                        areaStyle: {
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [{
+                                    offset: 0, color: 'rgba(93, 173, 226, 0.3)'
+                                }, {
+                                    offset: 1, color: 'rgba(93, 173, 226, 0.1)'
+                                }]
+                            }
+                        }
+                    },
+                    {
+                        name: '离婚登记对数',
+                        type: 'line',
+                        data: marriageData.map(item => item.离婚登记对数),
+                        smooth: true,
+                        lineStyle: {
+                            color: '#E74C3C',
+                            width: 3
+                        },
+                        itemStyle: {
+                            color: '#E74C3C'
+                        },
+                        areaStyle: {
+                            color: {
+                                type: 'linear',
+                                x: 0,
+                                y: 0,
+                                x2: 0,
+                                y2: 1,
+                                colorStops: [{
+                                    offset: 0, color: 'rgba(231, 76, 60, 0.3)'
+                                }, {
+                                    offset: 1, color: 'rgba(231, 76, 60, 0.1)'
+                                }]
+                            }
+                        }
+                    }
+                ]
+            };
+
+            myChart.setOption(option);
+
+            const quarterChartDom = document.getElementById('quarterComparison');
+            if (quarterChartDom) {
+                const quarterChart = echarts.init(quarterChartDom);
+                const quarterOption = {
+                    tooltip: {
+                        trigger: 'axis',
+                        axisPointer: {
+                            type: 'shadow'
+                        },
+                        formatter: function(params) {
+                            let result = params[0].axisValue + '<br/>';
+                            params.forEach(param => {
+                                result += param.marker + ' ' + param.seriesName + ': ' + param.value + '万对<br/>';
+                            });
+                            return result;
+                        }
+                    },
+                    legend: {
+                        data: ['2024年结婚', '2024年离婚', '2025年结婚', '2025年离婚'],
+                        top: 10
+                    },
+                    grid: {
+                        left: '3%',
+                        right: '3%',
+                        bottom: '5%',
+                        containLabel: true
+                    },
+                    xAxis: {
+                        type: 'category',
+                        data: quarterComparisonData.quarters,
+                        axisLabel: {
+                            fontSize: 12
+                        }
+                    },
+                    yAxis: {
+                        type: 'value',
+                        name: '万对',
+                        axisLabel: {
+                            fontSize: 12
+                        }
+                    },
+                    series: [
+                        {
+                            name: '2024年结婚',
+                            type: 'bar',
+                            data: quarterComparisonData.marriage2024,
+                            itemStyle: { color: '#5DADE2' },
+                            emphasis: { focus: 'series' }
+                        },
+                        {
+                            name: '2024年离婚',
+                            type: 'bar',
+                            data: quarterComparisonData.divorce2024,
+                            itemStyle: { color: '#A5B4FC' },
+                            emphasis: { focus: 'series' }
+                        },
+                        {
+                            name: '2025年结婚',
+                            type: 'bar',
+                            data: quarterComparisonData.marriage2025,
+                            itemStyle: { color: '#F59E0B' },
+                            emphasis: { focus: 'series' }
+                        },
+                        {
+                            name: '2025年离婚',
+                            type: 'bar',
+                            data: quarterComparisonData.divorce2025,
+                            itemStyle: { color: '#EF4444' },
+                            emphasis: { focus: 'series' }
+                        }
+                    ]
+                };
+                quarterChart.setOption(quarterOption);
+                charts.push(quarterChart);
+            }
+
+            // 响应式
+            window.addEventListener('resize', function() {
+                charts.forEach(chart => chart.resize());
+            });
+
+            // 数字动画
+            animateNumbers();
+        });
+
+        // 数字递增动画
+        function animateNumbers() {
+            const numbers = [
+                { element: 'marriageDecline', target: 50.1, suffix: '%' },
+                { element: 'divorceDecline', target: 31.8, suffix: '%' },
+                { element: 'totalMarriage', target: 610.6, suffix: '万' }
+            ];
+
+            numbers.forEach(num => {
+                const element = document.getElementById(num.element);
+                let current = 0;
+                const increment = num.target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= num.target) {
+                        current = num.target;
+                        clearInterval(timer);
+                    }
+                    element.textContent = current.toFixed(1) + num.suffix;
+                }, 30);
+            });
+        }
+
+        // 滚动动画
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // 观察所有需要动画的元素
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.data-card, .chart-container, .bg-white\\/60');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+<script>
+    document.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === ' ') {
+            e.preventDefault();
+            window.parent.postMessage('go-next', '*');
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            window.parent.postMessage('go-prev', '*');
+        }
+    });
+</script>
+</body>
+</html>

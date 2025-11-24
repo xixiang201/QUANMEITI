@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>婚姻自由再放宽，户口本不再设阻碍</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="cover-body">
+    <div class="cover-shell">
+        <div class="cover-stage" id="coverStage">
+            <!-- 封面图片区域 -->
+            <div class="cover-image" id="coverImage"></div>
+            
+            <!-- 标题区域 -->
+            <div class="cover-text">
+                <h1 class="hero-title cover-title opacity-0" id="mainTitle">
+                    婚姻自由再放宽<br>
+                    户口本不再设阻碍
+                </h1>
+                <p class="hero-subtitle cover-subtitle opacity-0" id="subtitle">
+                    2025年5月10日起，新修订的《婚姻登记条例》正式实施
+                </p>
+            </div>
+            
+            <!-- 滚动提示 -->
+            <div class="scroll-indicator opacity-0" id="scrollIndicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <p class="scroll-text">继续阅读</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', function() {
+            // 封面图片动画
+            anime({
+                targets: '#coverImage',
+                opacity: [0, 1],
+                scale: [0.8, 1],
+                duration: 1000,
+                easing: 'easeOutElastic(1, .8)',
+                delay: 300
+            });
+            
+            // 标题动画
+            anime({
+                targets: '#mainTitle',
+                opacity: [0, 1],
+                translateY: [50, 0],
+                duration: 800,
+                easing: 'easeOutQuart',
+                delay: 600
+            });
+            
+            // 副标题动画
+            anime({
+                targets: '#subtitle',
+                opacity: [0, 1],
+                translateY: [30, 0],
+                duration: 600,
+                easing: 'easeOutQuart',
+                delay: 900
+            });
+            
+            // 滚动提示动画
+            anime({
+                targets: '#scrollIndicator',
+                opacity: [0, 1],
+                duration: 400,
+                easing: 'easeOutQuart',
+                delay: 1200
+            });
+            
+            // 点击跳转到新闻页面
+            document.addEventListener('click', function() {
+                window.location.href = 'news.html';
+            });
+            
+            // 滚动提示点击
+            document.getElementById('scrollIndicator').addEventListener('click', function(e) {
+                e.stopPropagation();
+                window.location.href = 'news.html';
+            });
+        });
+    </script>
+<script>
+    document.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === ' ') {
+            e.preventDefault();
+            window.parent.postMessage('go-next', '*');
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            window.parent.postMessage('go-prev', '*');
+        }
+    });
+</script>
+</body>
+</html>
